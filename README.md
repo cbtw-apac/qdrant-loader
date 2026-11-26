@@ -7,6 +7,10 @@
 [![Test Coverage](https://img.shields.io/badge/coverage-view%20reports-blue)](https://qdrant-loader.net/coverage/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 
+## Project Archived !
+
+This project has now a new home and many more features ! Go to check [HarborRAG by CBTW](https://github.com/cbtw-apac/HarborRAG) !
+
 📝 **[Changelog v1.0.4](./CHANGELOG.md)** - Latest improvements and bug fixes
 
 <div align="left">
